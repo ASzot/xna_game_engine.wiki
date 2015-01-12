@@ -1,1 +1,1 @@
-Go [here](wumpusengine.com) for information on various topics into modifying elements of the game.
+Go [here](http://wumpusengine.com) for information on various topics into modifying elements of the game.
