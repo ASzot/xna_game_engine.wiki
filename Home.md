@@ -2,5 +2,5 @@
 
 The engine is explained in detail at http://wumpusengine.com
 
-[controls](wumpusengine.com/Usage.aspx)
+- [controls](http://wumpusengine.com/Usage.aspx)
 
